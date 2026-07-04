@@ -53,8 +53,8 @@ chat-ia/
 🔮 Próximas Melhorias
 
 
- Suporte a múltiplas conversas
- Exportar histórico do chat
- Escolha de personalidade/persona da IA
- Suporte a envio de imagens
- Lembrar do cliente em novas conversas
+ Suporte a múltiplas conversas,
+ Exportar histórico do chat,
+ Escolha de personalidade/persona da IA,
+ Suporte a envio de imagens,
+ Lembrar do cliente em novas conversas.
